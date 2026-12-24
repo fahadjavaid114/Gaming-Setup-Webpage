@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>Gaming Setup Webpage</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta charset="utf-8">
+<style>
+
+body {
+    margin: 0;
+    background: linear-gradient(to right, black, darkred);
+    color: white;
+    font-family: Arial;
+}
+
+nav {
+    background-color: #111;
+    padding: 10px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 15px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th, td {
+    border: 1px solid white;
+    padding: 8px;
+}
+
+th {
+    background-color: darkred;
+}
+
+img {
+    width: 100%;
+}
+
+.setup {display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:2rem;width:90%;margin:auto;} .setup-art{margin:0;} .monitor{background:#111;border:8px solid #888;min-height:12rem;display:grid;place-content:center;border-radius:.5rem;} nav a:focus-visible{outline:3px solid white;} @media(max-width:42rem){.setup{grid-template-columns:1fr;}}
+</style>
+</head>
+<body>
+
+<nav>
+    <a href="#home">Home</a>
+    <a href="#setup">Setup</a>
+    
+</nav>
+
+<h1 id="home" style="text-align:center;">Gaming Setup</h1>
+
+<!-- CONTAINER -->
+<main class="setup" id="setup">
+
+    <!-- LEFT 30% (DECLARED INSIDE TAG) -->
+    <section>
+        <table><caption>Illustrative build specifications</caption>
+            <tr>
+                <th scope="col">Component</th>
+                <th scope="col">Spec</th>
+            </tr>
+            <tr>
+                <td>CPU</td>
+                <td>i7</td>
+            </tr>
+            <tr>
+                <td>GPU</td>
+                <td>RTX 4070</td>
+            </tr>
+            <tr>
+                <td>RAM</td>
+                <td>16GB</td>
+            </tr>
+        </table>
+    </section>
+
+    <!-- RIGHT 70% (DECLARED INSIDE TAG) -->
+    <section>
+        <figure class="setup-art"><div role="img" aria-label="Illustrative computer monitor and desk" class="monitor">DISPLAY</div><figcaption>Illustrative setup layout</figcaption></figure>
+    </section>
+
+</main>
+
+</body>
+</html>
