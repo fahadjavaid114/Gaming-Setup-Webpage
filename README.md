@@ -1,10 +1,17 @@
 # Gaming Setup Webpage
 
+**Live demo:** [https://fahadjavaid114.github.io/Gaming-Setup-Webpage/](https://fahadjavaid114.github.io/Gaming-Setup-Webpage/)
+
 Fahad Javaid originally created this project as a Web Technologies course exercise. A static gaming setup showcase with a sample PC component/specification table and illustration.
 
-**Live demo:** [Open on GitHub Pages](https://fahadjavaid114.github.io/Gaming-Setup-Webpage/)
+## Local run setup
 
-## Run locally
+Clone the repository (or download its ZIP and open the extracted folder):
+
+```sh
+git clone https://github.com/fahadjavaid114/Gaming-Setup-Webpage.git
+cd Gaming-Setup-Webpage
+```
 
 Open `index.html` in a modern browser. No build step is needed for local use.
 
